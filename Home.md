@@ -16,8 +16,10 @@
  객체.메서드명(); //해당객체의 메서드를 호출
 			 
 			 
-document.getElementById("i1").innerText //(여기에서는 ) HTML div요소의 innerText속성값 가져오기
-			 document.getElementById("i1").innerText='블러브럴'; // //(여기에서는 ) HTML div요소의 innerText속성값을 블러브럴 설정
+document.getElementById("i1").innerText
+//(여기에서는 ) HTML div요소의 innerText속성값 가져오기
+document.getElementById("i1").innerText='블러브럴'; 
+// //(여기에서는 ) HTML div요소의 innerText속성값을 블러브럴 설정
 document.getElementById("i1"); //document 객체의 getElementById() 메서드 호출
 			 
 			 
